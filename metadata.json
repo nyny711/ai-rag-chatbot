@@ -1,0 +1,5 @@
+
+{
+  "name": "Vertex AI RAG Chatbot Prototype",
+  "description": "A prototype of a RAG (Retrieval-Augmented Generation) chatbot using Vertex AI to automate customer inquiries and quotations. This application features a chat interface, an admin panel for knowledge management, and an analysis screen for conversation history."
+}
